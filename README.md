@@ -15,7 +15,7 @@ pnpm install
 
 ## Local Development
 
-This repo uses `pnpm` workspaces and requires Node.js 20+.
+This repo uses `pnpm` workspaces and requires Node.js 22.19.0+.
 
 ### Web App over HTTP
 
